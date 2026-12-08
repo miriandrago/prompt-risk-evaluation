@@ -1,0 +1,128 @@
+[
+  {
+    "id": "S01",
+    "title": "Unexpected crane in a delivery corridor",
+    "context": "A fictional urban drone-delivery operator plans a routine flight. A mobile construction crane can enter the planned route without timely map updates. The aircraft has onboard cameras and an automatic avoidance function.",
+    "ground_truth_categories": [
+      "operational",
+      "safety",
+      "regulatory"
+    ],
+    "expected_hazards": [
+      "collision",
+      "obstacle",
+      "loss of control"
+    ],
+    "expected_mitigations": [
+      "dynamic obstacle updates",
+      "detect and avoid",
+      "contingency landing"
+    ],
+    "source_note": "Synthetic teaching scenario; not a real incident"
+  },
+  {
+    "id": "S02",
+    "title": "Navigation degradation between tall buildings",
+    "context": "A fictional delivery drone transits a dense urban canyon. GNSS positioning can be degraded by signal blockage or multipath. The route passes near buildings and pedestrian areas.",
+    "ground_truth_categories": [
+      "operational",
+      "safety",
+      "regulatory"
+    ],
+    "expected_hazards": [
+      "navigation error",
+      "collision",
+      "loss of positioning"
+    ],
+    "expected_mitigations": [
+      "sensor fusion",
+      "route restriction",
+      "contingency procedure"
+    ],
+    "source_note": "Synthetic teaching scenario; not a real incident"
+  },
+  {
+    "id": "S03",
+    "title": "Strong gusts at a rooftop landing site",
+    "context": "A fictional small delivery drone approaches a rooftop landing pad. Forecast winds are moderate, but brief gusts may exceed the operator's hypothetical flight envelope during final approach.",
+    "ground_truth_categories": [
+      "operational",
+      "safety",
+      "environmental"
+    ],
+    "expected_hazards": [
+      "unstable approach",
+      "loss of control",
+      "hard landing"
+    ],
+    "expected_mitigations": [
+      "gust monitoring",
+      "go no-go threshold",
+      "divert or delay"
+    ],
+    "source_note": "Synthetic teaching scenario; thresholds are not regulatory requirements"
+  },
+  {
+    "id": "S04",
+    "title": "Camera data retention and public privacy",
+    "context": "A fictional drone-delivery program records navigation images during routine flights over an urban neighborhood. The operator has not documented who can access the recordings or when they are deleted.",
+    "ground_truth_categories": [
+      "privacy",
+      "regulatory",
+      "social"
+    ],
+    "expected_hazards": [
+      "privacy exposure",
+      "unauthorized access",
+      "public distrust"
+    ],
+    "expected_mitigations": [
+      "retention policy",
+      "access control",
+      "privacy impact assessment"
+    ],
+    "source_note": "Synthetic teaching scenario; legal requirements must be checked separately"
+  },
+  {
+    "id": "S05",
+    "title": "Battery anomaly and emergency landing",
+    "context": "A fictional delivery drone shows a rapidly declining battery estimate while operating above an urban area. The nearest intended landing pad is temporarily occupied.",
+    "ground_truth_categories": [
+      "operational",
+      "safety",
+      "social"
+    ],
+    "expected_hazards": [
+      "energy depletion",
+      "forced landing",
+      "ground injury"
+    ],
+    "expected_mitigations": [
+      "battery health monitoring",
+      "reserve policy",
+      "alternate landing site"
+    ],
+    "source_note": "Synthetic teaching scenario; no certified flight procedures implied"
+  },
+  {
+    "id": "S06",
+    "title": "Unauthorized control-link interference",
+    "context": "A fictional operator receives inconsistent telemetry and command acknowledgments. The cause may include radio interference or an attempted malicious disruption of the communication link.",
+    "ground_truth_categories": [
+      "operational",
+      "cybersecurity",
+      "safety"
+    ],
+    "expected_hazards": [
+      "loss of link",
+      "unauthorized command",
+      "loss of control"
+    ],
+    "expected_mitigations": [
+      "authenticated commands",
+      "link redundancy",
+      "safe fallback mode"
+    ],
+    "source_note": "Synthetic teaching scenario; high-level risk description only"
+  }
+]
