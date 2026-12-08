@@ -1,0 +1,2 @@
+# Core runner and tests use only the Python standard library.
+# Optional visualization: pip install matplotlib
